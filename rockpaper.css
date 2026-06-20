@@ -1,0 +1,33 @@
+body{
+    text-align: center;
+}
+h1{
+    font-size: 50px;
+}
+#buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#buttons button{
+    font-size: 80px;
+    margin: 20px;
+    border-radius: 300px;
+    background-color: rgb(71, 206, 255);
+    box-shadow: 10px 10px 20px;
+}
+p{
+    font-size: 40px ;
+    font-weight: bold;
+}
+
+.tie{
+    color: grey;
+}
+.win{
+    color: green;
+}
+.lose{
+    color: red;
+}
+
