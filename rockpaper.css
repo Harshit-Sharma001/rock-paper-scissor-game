@@ -52,7 +52,6 @@ p{
     color: red;
 }
 
-/* Mobile Devices */
 @media screen and (max-width: 768px){
 
     h1{
